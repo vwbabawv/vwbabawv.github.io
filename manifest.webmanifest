@@ -1,0 +1,19 @@
+{
+  "name": "출퇴근도장 - 잔업·야간수당 자동 계산",
+  "short_name": "출퇴근도장",
+  "description": "출퇴근 한 번 누르면 잔업·야간·특근 수당까지 자동 계산해요",
+  "lang": "ko",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F4F6F9",
+  "theme_color": "#1F3A5F",
+  "categories": ["business", "productivity"],
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
